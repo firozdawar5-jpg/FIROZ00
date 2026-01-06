@@ -1,0 +1,17 @@
+
+{
+  "short_name": "न्यू दावर",
+  "name": "न्यू दावर ट्रेडर्स",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2362/2362331.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#78350f",
+  "background_color": "#fcfaf7"
+}
